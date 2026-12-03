@@ -1,17 +1,22 @@
 <!-- ===== Header ===== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=180&section=header&text=madoromi05&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Programmer%20%7C%20Unity%20%2F%20C%2B%2B&descAlignY=60&descSize=16" alt="header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,100:7c3aed&height=180&section=header&text=madoromi05&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Game%20Programmer%20%7C%20C%2B%2B%20%2F%20DirectX11%20%2F%20Unity&descAlignY=60&descSize=16" alt="header" />
 </p>
 
 ---
 
 <p align="center">
+  🎮 プレイ動画・ソースコード・技術解説はこちら：
+  <br />
   <a href="https://madoromi05.github.io/GamePortfolio/">
     <img src="https://img.shields.io/badge/Portfolio-Game%20Works-1e1b4b?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
   </a>
   <br />
   <a href="https://x.com/madoromi_81">
     <img src="https://img.shields.io/badge/X-@madoromi__81-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  </a>
+  <a href="https://atcoder.jp/users/madoromi05">
+    <img src="https://img.shields.io/badge/AtCoder-madoromi05-222222?style=for-the-badge" alt="AtCoder" />
   </a>
   <br />
   ✍ 週2で続けている技術ブログ：
@@ -24,23 +29,26 @@
 ## 🛠 Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=unity,cs,cpp,dotnet,git,github,visualstudio,vscode&perline=8" alt="tech stack" />
+  <img src="https://skillicons.dev/icons?i=cpp,cs,unity,dotnet,visualstudio,git,github,notion&perline=8" alt="tech stack" />
 </p>
 
 | 分野 | 使っているもの |
 | --- | --- |
-| Engine / Library | Unity, DOTween, DxLib |
-| Language | C#, C++ |
-| Tools | Git, SourceTree, notion, RenderDoc |
+| Language | C++（2024年7月〜・個人制作／AtCoder）, C#（2025年2月〜・Unity） |
+| Engine / Graphics | Unity, DirectX11（自作エンジン）, HLSL |
+| Library | DOTween, DxLib |
+| Tools | Git, Sourcetree, Visual Studio, RenderDoc, Notion |
 
 ## 🕹 Works
 
-| 作品 | ジャンル | 技術 | ひとこと |
+| 作品 | ジャンル・体制 | 技術 | ひとこと |
 | --- | --- | --- | --- |
-| [**LAST DROP**](https://github.com/madoromi05/LastDrop) | 3D FPS シューティング | C++ / DirectX11 | DirectX11 で描画エンジンを自作 |
-| [**遺族写真**](https://github.com/madoromi05/2026_HorrorGame_BereavedPhoto)  | 一人称ホラー | Unity | Prim 法の最小全域木で接続を保証し、A* で通路を足すランダムマップ生成 |
-| [**BleakCage**](https://github.com/madoromi05/BleakCage) | ターン制カード RPG | Unity / DOTween | コマンドパターン＋OCP でカード効果を拡張しやすく。CSV → ScriptableObject のエディタ拡張 |
-| [**フリップダッシュ**](https://github.com/madoromi05/2026_Dxlib_FlipDash) | マルチプレイ 2D アクション | C++ / DxLib / .NET | 自作サーバーでリアルタイム同期。スナップショット差分で通信量を削減 |
+| [**LAST DROP**](https://github.com/madoromi05/LastDrop) | 3D FPS<br />個人・約5か月 | C++ / DirectX11 | 描画エンジンを自作（コンポーネント指向）。計測しながら最適化し、描画命令 -88%・CPU の処理時間 -61% |
+| [**遺族写真**](https://github.com/madoromi05/BereavedPhoto) | 一人称ホラー<br />チーム・約3か月 | Unity / C# / HLSL | Prim 法＋A* のランダムマップ生成で全部屋への到達を保証。HLSL でホラー向けのシェーダー |
+| [**フリップダッシュ**](https://github.com/madoromi05/2026_Dxlib_FlipDash) | マルチプレイ 2D アクション<br />個人・約3か月 | C++ / DxLib / C# (.NET) | 自作 UDP サーバーでリアルタイム同期。seed の配布と差分だけの送信で通信量を削減 |
+| [**BleakCage**](https://github.com/madoromi05/BleakCage) | ターン制カード RPG<br />チーム・約6か月 | Unity / C# / DOTween | コマンドパターンでカード効果を追加しやすく（OCP）。CSV → ScriptableObject のデータ調整ツール |
+
+➡ プレイ動画と技術解説は [ポートフォリオサイト](https://madoromi05.github.io/GamePortfolio/) へ
 
 ## ✍ Latest Blog Posts
 
