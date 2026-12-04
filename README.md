@@ -54,9 +54,9 @@
 
 <!-- 下の START〜END の間は GitHub Actions（blog-post-workflow.yml）が自動で書き換える -->
 <!-- BLOG-POST-LIST:START -->
+- [【ゲーム制作C++】ファイルの並び順だけで、起動時の自動登録が消える?!](https://madoromi-game.hatenablog.com/entry/2026/12/04/092928) <sub>2026/12/04</sub>
 - [【ゲーム制作　C++】書き換え可能か× 評価されるかで決める、const / constexpr / constevalの使い分け](https://madoromi-game.hatenablog.com/entry/2026/11/30/132856) <sub>2026/11/30</sub>
-- [【ゲーム制作　C++】intのサイズは環境で変わる？](https://madoromi-game.hatenablog.com/entry/2026/11/27/093255) <sub>2026/11/27</sub>
-- [【ゲーム制作　C++】noexcept 例外禁止の門番は何をしてるのか](https://madoromi-game.hatenablog.com/entry/2026/11/23/155301) <sub>2026/11/23</sub><!-- BLOG-POST-LIST:END -->
+- [【ゲーム制作　C++】intのサイズは環境で変わる？](https://madoromi-game.hatenablog.com/entry/2026/11/27/093255) <sub>2026/11/27</sub><!-- BLOG-POST-LIST:END -->
 
 ➡ [もっと読む](https://madoromi-game.hatenablog.com/)
 
