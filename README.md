@@ -54,9 +54,9 @@
 
 <!-- 下の START〜END の間は GitHub Actions（blog-post-workflow.yml）が自動で書き換える -->
 <!-- BLOG-POST-LIST:START -->
+- [【ゲーム制作C++】シェーダーを書く前に覚えたい基礎](https://madoromi-game.hatenablog.com/entry/2026/12/18/092404) <sub>2026/12/18</sub>
 - [ポストプロセスって結局何なの？](https://madoromi-game.hatenablog.com/entry/2026/12/14/165946) <sub>2026/12/14</sub>
-- [【ゲーム制作 C++】ラスタライザ（RS）― 三角形が画素になるまで](https://madoromi-game.hatenablog.com/entry/2026/12/11/085913) <sub>2026/12/10</sub>
-- [【ゲーム制作】パイプライン用語基礎](https://madoromi-game.hatenablog.com/entry/2026/12/07/105358) <sub>2026/12/07</sub><!-- BLOG-POST-LIST:END -->
+- [【ゲーム制作 C++】ラスタライザ（RS）― 三角形が画素になるまで](https://madoromi-game.hatenablog.com/entry/2026/12/11/085913) <sub>2026/12/10</sub><!-- BLOG-POST-LIST:END -->
 
 ➡ [もっと読む](https://madoromi-game.hatenablog.com/)
 
